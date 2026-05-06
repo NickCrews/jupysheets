@@ -15,7 +15,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "jupyter-server>=2.17.0",
+    "jupyter-server>=2.18.0",
 ]
 
 [tool.uv.workspace]
